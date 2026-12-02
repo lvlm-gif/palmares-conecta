@@ -9,6 +9,7 @@ const negocios = [
 
 const lista = document.querySelector("#listaNegocios");
 const busca = document.querySelector("#campoBusca");
+const limparBusca = document.querySelector("#limparBusca");
 const contador = document.querySelector("#contador");
 const mensagemVazia = document.querySelector("#mensagemVazia");
 const botoesFiltro = document.querySelectorAll(".filtro");
@@ -44,6 +45,7 @@ function criarCartao(negocio) {
 
 function atualizarCatalogo() {
   const termo = busca.value.trim().toLocaleLowerCase("pt-BR");
+  limparBusca.hidden = busca.value.length === 0;
 
   const resultados = negocios.filter((negocio) => {
     const correspondeCategoria = categoriaAtual === "Todos" || negocio.categoria === categoriaAtual;
@@ -71,4 +73,9 @@ botoesFiltro.forEach((botao) => {
 });
 
 busca.addEventListener("input", atualizarCatalogo);
+limparBusca.addEventListener("click", () => {
+  busca.value = "";
+  busca.focus();
+  atualizarCatalogo();
+});
 atualizarCatalogo();
