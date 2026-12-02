@@ -94,3 +94,21 @@ Esta é uma primeira versão demonstrativa, sem cadastro real, autenticação, b
 ## Licença
 
 Este projeto está disponibilizado sob a licença MIT. Consulte o arquivo [`LICENSE`](LICENSE).
+
+## Projeto de referência e Fork
+
+Para estudar funcionalidades semelhantes, foi utilizado como referência o projeto Js Catalog.
+
+- **Projeto original:** https://github.com/carobarreirov/js-catalog
+- **Fork realizado:** https://github.com/lvlm-gif/js-catalog
+
+### Melhorias realizadas no Fork
+
+1. Pesquisa de produtos em tempo real, atualizando os resultados enquanto o usuário digita.
+2. Botão para limpar a pesquisa e voltar a exibir todos os produtos.
+
+### Ideia aproveitada no Palmares Conecta
+
+A funcionalidade de limpar a pesquisa também foi incorporada ao Palmares Conecta, permitindo que o usuário apague o termo pesquisado e visualize novamente os estabelecimentos.
+
+As alterações foram organizadas em commits separados utilizando Conventional Commits.
