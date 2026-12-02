@@ -95,6 +95,19 @@ Esta é uma primeira versão demonstrativa, sem cadastro real, autenticação, b
 
 Este projeto está disponibilizado sob a licença MIT. Consulte o arquivo [`LICENSE`](LICENSE).
 
+## Organização do desenvolvimento
+
+O projeto utiliza o GitHub Flow para organizar o desenvolvimento.
+
+- `main`: versão principal e estável do projeto.
+- `feature/`: branches para desenvolver novas funcionalidades.
+- `hotfix/`: branches para corrigir problemas urgentes.
+- `release/`: branches para preparar versões de lançamento.
+
+As alterações devem ser registradas em commits pequenos e objetivos, utilizando o padrão Conventional Commits.
+
+Toda funcionalidade concluída deve ser enviada por meio de um Pull Request para revisão antes de ser integrada à branch principal.
+
 ## Projeto de referência e Fork
 
 Para estudar funcionalidades semelhantes, foi utilizado como referência o projeto Js Catalog.
