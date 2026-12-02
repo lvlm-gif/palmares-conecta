@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo demonstrativo de pequenos negócios de Palmares, Pernambuco.">
+  <title>Palmares Conecta | Comércio local</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#" aria-label="Palmares Conecta, início">
+      <span class="marca-icone" aria-hidden="true">PC</span>
+      <span>Palmares <strong>Conecta</strong></span>
+    </a>
+    <span class="local">Palmares · Pernambuco</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="sobretitulo">VALORIZE O QUE É DAQUI</p>
+      <h1>Encontre o que você procura <span>perto de você.</span></h1>
+      <p class="intro">Um catálogo demonstrativo para descobrir pequenos negócios e serviços de Palmares.</p>
+      <label class="busca">
+        <span class="sr-only">Pesquisar estabelecimentos</span>
+        <span aria-hidden="true">⌕</span>
+        <input id="campoBusca" type="search" placeholder="Busque por nome ou categoria..." autocomplete="off">
+      </label>
+    </section>
+
+    <section class="catalogo" aria-labelledby="tituloCatalogo">
+      <div class="cabecalho-catalogo">
+        <div>
+          <p class="sobretitulo">CATÁLOGO LOCAL</p>
+          <h2 id="tituloCatalogo">Conheça opções da região</h2>
+        </div>
+        <span id="contador" class="contador" aria-live="polite"></span>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar por categoria">
+        <button class="filtro ativo" data-categoria="Todos" type="button" aria-pressed="true">Todos</button>
+        <button class="filtro" data-categoria="Alimentação" type="button" aria-pressed="false">Alimentação</button>
+        <button class="filtro" data-categoria="Moda" type="button" aria-pressed="false">Moda</button>
+        <button class="filtro" data-categoria="Serviços" type="button" aria-pressed="false">Serviços</button>
+      </div>
+
+      <div id="listaNegocios" class="grade" aria-live="polite"></div>
+      <p id="mensagemVazia" class="vazio" hidden>Nenhum resultado encontrado. Tente outro nome ou categoria.</p>
+    </section>
+
+    <aside class="aviso">
+      <strong>Projeto acadêmico:</strong> os nomes e as informações dos estabelecimentos desta página são fictícios e servem somente para demonstrar o funcionamento do catálogo.
+    </aside>
+  </main>
+
+  <footer>
+    <span>Palmares Conecta</span>
+    <span>Projeto demonstrativo · Palmares, PE</span>
+  </footer>
+</body>
+</html>
